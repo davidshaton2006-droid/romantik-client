@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+__pycache__/
+node_modules/
+.DS_Store
+*.tmp
+# Local customer/production data must never be committed.
+private/
+secrets/
+uploads/
+database/
